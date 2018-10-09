@@ -4,5 +4,5 @@ Welcome to the cemaritan wiki!
 Case Management Systems
 
 ## Technology
-Application Architecture
+Application Architecture  
 Serverless How To
